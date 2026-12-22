@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreInvocation": [
+      {
+        "command": "node ./hooks/epistemology_enforcer.mjs PreInvocation",
+        "timeout": 5000
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "command": "node ./hooks/epistemology_enforcer.mjs PostToolUse",
+        "timeout": 3000
+      }
+    ]
+  }
+}

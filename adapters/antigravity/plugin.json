@@ -1,0 +1,5 @@
+{
+  "name": "ai-epistemology-enforcer",
+  "version": "1.0.0",
+  "description": "Shared AI Epistemology pre-retrieval and failure-enforcement hooks for Antigravity"
+}

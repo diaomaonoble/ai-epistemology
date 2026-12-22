@@ -1,0 +1,7 @@
+name: epistemology
+version: "1.0.0"
+description: "AI认识论 — 可解释的经验学习引擎，作为 Hermes 外部记忆提供商"
+author: lao-xia
+requires:
+  - python >= 3.10
+entry: __init__.py

@@ -1,0 +1,7 @@
+name: epistemology-enforcer
+version: 3.1.0
+description: "自动预检索AI认识论经验库+强制铁律+工具失败提醒链。每轮轻量检索注入命中规则；工具报错时就地追加\"先查经验库\"提醒（含累计次数升级）。代码级强制。"
+author: "Hermes + maintainer"
+provides_hooks:
+  - pre_llm_call
+  - transform_tool_result

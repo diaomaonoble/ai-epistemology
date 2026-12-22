@@ -1,0 +1,16 @@
+{
+  "id": "cdp-scraping",
+  "name": "CDP Browser Automation & Multi-Source Scraping Pack",
+  "kind": "domain",
+  "author": "diaomaonoble",
+  "version": "1.0.0",
+  "lesson_count": 14,
+  "tags": [
+    "cdp",
+    "browser",
+    "react",
+    "scraping",
+    "bilibili"
+  ],
+  "description": "Pluggable domain experience pack (14 verified lessons). Hot-swap anytime with `ep.py pack install/remove cdp-scraping`."
+}

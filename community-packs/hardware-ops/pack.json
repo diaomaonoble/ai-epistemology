@@ -1,0 +1,16 @@
+{
+  "id": "hardware-ops",
+  "name": "Windows Hardware, Networking & Mobile Ops Pack",
+  "kind": "domain",
+  "author": "diaomaonoble",
+  "version": "1.0.0",
+  "lesson_count": 11,
+  "tags": [
+    "windows",
+    "usb",
+    "adb",
+    "networking",
+    "ios"
+  ],
+  "description": "Pluggable domain experience pack (11 verified lessons). Hot-swap anytime with `ep.py pack install/remove hardware-ops`."
+}

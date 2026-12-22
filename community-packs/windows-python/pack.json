@@ -1,0 +1,16 @@
+{
+  "id": "windows-python",
+  "name": "Windows + Python + Shell Survival Pack",
+  "kind": "domain",
+  "author": "diaomaonoble",
+  "version": "1.0.0",
+  "lesson_count": 15,
+  "tags": [
+    "windows",
+    "python",
+    "powershell",
+    "git-bash",
+    "audio"
+  ],
+  "description": "Pluggable domain experience pack (15 verified lessons). Hot-swap anytime with `ep.py pack install/remove windows-python`."
+}

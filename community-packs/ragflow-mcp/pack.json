@@ -1,0 +1,16 @@
+{
+  "id": "ragflow-mcp",
+  "name": "RAGFlow, MCP & Multi-AI Engineering Pack",
+  "kind": "domain",
+  "author": "diaomaonoble",
+  "version": "1.0.0",
+  "lesson_count": 12,
+  "tags": [
+    "ragflow",
+    "mcp",
+    "sandbox",
+    "ffmpeg",
+    "multi-ai"
+  ],
+  "description": "Pluggable domain experience pack (12 verified lessons). Hot-swap anytime with `ep.py pack install/remove ragflow-mcp`."
+}

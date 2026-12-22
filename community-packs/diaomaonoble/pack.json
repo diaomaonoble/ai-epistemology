@@ -1,0 +1,25 @@
+{
+  "id": "diaomaonoble",
+  "name": "diaomaonoble Full Author Cartridge (52 Cross-Domain Lessons)",
+  "kind": "author",
+  "author": "diaomaonoble",
+  "version": "1.0.0",
+  "lesson_count": 52,
+  "includes_domains": [
+    "windows-python",
+    "cdp-scraping",
+    "ragflow-mcp",
+    "hardware-ops"
+  ],
+  "tags": [
+    "author-pack",
+    "composite",
+    "windows",
+    "cdp",
+    "ragflow",
+    "mcp",
+    "multi-ai",
+    "hardware"
+  ],
+  "description": "Composite author experience cartridge containing all 52 curated cross-domain lessons from @diaomaonoble. Unlike a single-task Skill, an author pack plugs a complete multi-domain debugging mindset into your shared pool — and unplugs cleanly in one command (`ep.py pack remove diaomaonoble`)."
+}

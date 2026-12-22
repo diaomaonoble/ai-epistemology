@@ -1,0 +1,5 @@
+# Core Markdown search, atomic locking, CLI, and stdio MCP server require ONLY Python 3.10+ stdlib!
+# Optional dependencies for semantic vector search, graph store, and dashboard:
+numpy>=1.24
+requests>=2.31
+networkx>=3.0

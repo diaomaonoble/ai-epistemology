@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ai-epistemology": {
+      "command": "python",
+      "args": ["/path/to/ai-epistemology/adapters/mcp/epistemology_mcp.py"],
+      "env": {
+        "WORKSPACE_ROOT": "/path/to/your-shared-epistemology-pool",
+        "PYTHONIOENCODING": "utf-8",
+        "EPISTEMOLOGY_BROADCAST": "0"
+      }
+    }
+  }
+}

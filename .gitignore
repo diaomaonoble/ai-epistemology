@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+unified_search_result.json
+memory/vectors/
+memory/experience_graph.json
+*.bak*
+.env
