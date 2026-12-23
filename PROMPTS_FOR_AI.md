@@ -85,3 +85,7 @@
    （或者按需只装单个领域包：`windows-python` / `cdp-scraping` / `ragflow-mcp` / `hardware-ops`，或插拔朋友发来的本地包目录）。
 3. 如果以后不想要某个作者的经验包，直接运行 `python ep.py --root ~/.ai-epistemology pack remove <pack_id>` 一键卸载，确认只删掉 `memory/pack--<pack_id>/`，绝不碰我自己的个人经验目录。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/ai-epistemology](https://github.com/diaomaonoble/ai-epistemology) 点个右上角 **Star** 收藏防走丢，后续更新新适配器与新经验包也能第一时间找到！

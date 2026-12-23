@@ -1,5 +1,7 @@
 # AI Epistemology (AI 认识论) — Multi-AI Shared Explainable Experience-Learning Engine
 
+![AI Epistemology — Multi-AI Shared Anti-Mistake Brain & Hot-Pluggable Experience Packs](./docs/preview_hero.png)
+
 <!-- DIRECT_DOWNLOAD_START -->
 ## 📦 官方免 Git 直链下载（国内朋友可直接下载压缩包，带防篡改 SHA-256 校验）
 
@@ -129,6 +131,11 @@ Set one environment variable (`WORKSPACE_ROOT=~/.ai-epistemology`) and connect e
 - `memory/` — Clean starter templates (with synthetic demo entries)
 - `tests/` — Portable offline test suite
 - `PROMPTS_FOR_AI.md` — Ready-to-paste prompts for any AI agent
+
+## ⭐ 支持与交流
+
+如果这个工具帮你省下了重复排坑的时间、或者让你的多个本机 AI 真的用上了同一个“防踩坑大脑”，欢迎顺手点一下右上角的 **⭐ Star** 收藏防走丢，也让更多有同样痛点的朋友看到！  
+有任何报错、建议，或者想贡献你的经验包（Experience Pack），欢迎直接提 [Issue](https://github.com/diaomaonoble/ai-epistemology/issues) 或 PR。
 
 ## License
 
