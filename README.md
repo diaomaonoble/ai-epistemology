@@ -1,5 +1,17 @@
 # AI Epistemology (AI 认识论) — Multi-AI Shared Explainable Experience-Learning Engine
 
+<!-- DIRECT_DOWNLOAD_START -->
+## 📦 官方免 Git 直链下载（国内朋友可直接下载压缩包，带防篡改 SHA-256 校验）
+
+- **Release 发布页**：https://github.com/diaomaonoble/ai-epistemology/releases/tag/v1.0.0
+- **压缩包直链（175 KB）**：https://github.com/diaomaonoble/ai-epistemology/releases/download/v1.0.0/AI-Epistemology-v1.0.0.zip
+- **校验文件直链**：https://github.com/diaomaonoble/ai-epistemology/releases/download/v1.0.0/CHECKSUMS.sha256
+- **整包 SHA-256**：`B0DADD90F5E4B10E474CB7ADA220688732287E2AE49A1448087F1ACEF98C9DA3`
+
+> **免折腾提示**：不需要会用 `git`！直接点上方压缩包直链下载（若网络访问 GitHub 较慢，可开代理或用常用下载器拉取），**落盘后先核对 SHA-256 严格等于 `B0DADD90F5E4B10E474CB7ADA220688732287E2AE49A1448087F1ACEF98C9DA3`** 再解压；然后把整个解压目录交给你的本机 AI（Claude Code / Antigravity / Cursor / Codex / Hermes / Trae）并复制下方提示词即可全自动跑通！
+<!-- DIRECT_DOWNLOAD_END -->
+
+
 > **Give ALL your AI agents one shared, self-evolving anti-mistake brain — so Claude, Cursor, Antigravity & Hermes never waste 40 minutes hitting the same bug twice.**  
 > **给电脑上所有 AI 装同一个“防重复踩坑大脑”：一次踩坑，全员永久免疫！零依赖 MCP + 代码级 Hook 强制拦截 + 内置 52 条血泪实战经验包。**
 
