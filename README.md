@@ -6,9 +6,9 @@
 - **Release 发布页**：https://github.com/diaomaonoble/ai-epistemology/releases/tag/v1.0.0
 - **压缩包直链（176 KB）**：https://github.com/diaomaonoble/ai-epistemology/releases/download/v1.0.0/AI-Epistemology-v1.0.0.zip
 - **校验文件直链**：https://github.com/diaomaonoble/ai-epistemology/releases/download/v1.0.0/CHECKSUMS.sha256
-- **整包 SHA-256**：`8F01D471D753E326F50101561D4B4DC149C86E39B958A25F04E6597F38603187`
+- **整包 SHA-256**：`B0DADD90F5E4B10E474CB7ADA220688732287E2AE49A1448087F1ACEF98C9DA3`
 
-> **免折腾提示**：不需要会用 `git`！直接点上方压缩包直链下载（若网络访问 GitHub 较慢，可开代理或用常用下载器拉取），**落盘后先核对 SHA-256 严格等于 `8F01D471D753E326F50101561D4B4DC149C86E39B958A25F04E6597F38603187`** 再解压；然后把整个解压目录交给你的本机 AI（Claude Code / Antigravity / Cursor / Codex / Hermes / Trae）并复制下方提示词即可全自动跑通！
+> **免折腾提示**：不需要会用 `git`！直接点上方压缩包直链下载（若网络访问 GitHub 较慢，可开代理或用常用下载器拉取），**落盘后先核对 SHA-256 严格等于 `B0DADD90F5E4B10E474CB7ADA220688732287E2AE49A1448087F1ACEF98C9DA3`** 再解压；然后把整个解压目录交给你的本机 AI（Claude Code / Antigravity / Cursor / Codex / Hermes / Trae）并复制下方提示词即可全自动跑通！
 <!-- DIRECT_DOWNLOAD_END -->
 
 > **Give ALL your AI agents one shared, self-evolving anti-mistake brain — so Claude, Cursor, Antigravity & Hermes never waste 40 minutes hitting the same bug twice.**  
